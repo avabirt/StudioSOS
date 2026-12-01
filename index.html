@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio SOS | Design Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">S</div>
+        <div>
+          <h2>Studio SOS</h2>
+          <span>DESIGN ASSISTANT</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <p class="section-label">WORKSPACE</p>
+        <button class="nav-item active">⌂ &nbsp; Model Assistant</button>
+        <button class="nav-item" id="historyButton">◷ &nbsp; Recent Activity</button>
+      </div>
+
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span>
+        Local workspace
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">YOUR DESIGN WORKSPACE</span>
+          <h1>Model Assistant</h1>
+        </div>
+        <div class="version">STUDIO SOS · 1.0</div>
+      </header>
+
+      <section class="welcome">
+        <p class="eyebrow">WELCOME TO STUDIO SOS</p>
+        <h2>Let's get your design<br>back on track.</h2>
+        <p>Describe what's happening in your model.
+        I'll help you understand the problem and explore possible solutions.</p>
+      </section>
+
+      <section class="workspace">
+        <div class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Describe your issue</h3>
+              <p>Tell me what happened while editing your model.</p>
+            </div>
+            <span class="tag">ASSISTANT</span>
+          </div>
+
+          <textarea id="problemInput"
+            placeholder="Example: I moved a wall slightly and now my kitchen cabinets have shifted too. I don't understand why this happened..."></textarea>
+
+          <div class="input-footer">
+            <span>Be as specific as possible.</span>
+            <button id="analyzeButton">Analyze issue →</button>
+          </div>
+        </div>
+
+        <div class="panel results" id="results">
+          <div class="empty-state">
+            <div class="empty-icon">✳</div>
+            <h3>Your design, your control.</h3>
+            <p>Your diagnosis and recommended solutions will appear here.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="principles">
+        <div>01 <span>Understand the issue</span></div>
+        <div>02 <span>Explore solutions</span></div>
+        <div>03 <span>Stay in control</span></div>
+      </section>
+
+      <footer>
+        STUDIO SOS &nbsp; · &nbsp; BUILT TO SUPPORT DESIGNERS
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
